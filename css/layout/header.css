@@ -1,0 +1,39 @@
+.site-header{
+  padding-top: 30px;
+  padding-bottom: 5px;
+  background: linear-gradient(135deg, #0078ff, #00c6ff);
+  color: white;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+   
+}
+.header__wrapper{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav__list{
+  display: flex;
+  gap: 60px;
+}
+.nav__link{
+  font-size: 20px;
+  color: white;
+  transition: color 0,3s linear;
+}
+.nav__link:hover{
+  color: #fd6f00;
+}
+.nav__link:active{
+  opacity: 0.5;
+}
+.hire-me{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  width: 141px;
+  height: 43px;
+  color: white;
+  background-color:#0078ff;
+}

@@ -1,0 +1,156 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+height: 100vh;
+background: url(https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0zMDktYWV3LTAxM18xXzEuanBn.jpg) no-repeat center/ cover ;
+padding: 50px 5%;
+}
+.container1 {
+position: relative;
+height: 100%;
+background: rgba(255, 255, 255, .1);
+border: 2px solid rgba(255, 255, 255, .2);
+border-radius: 30px;
+backdrop-filter: blur(30px );
+transform: scale(0);
+animation: zoom-in 1s ease forwards;
+
+}
+@keyframes zoom-in{
+100%{
+  transform: scale(1);
+}
+}
+header{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 5%;
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+.animated{
+  transform: translateY(30px);
+  opacity: 0;
+  animation: slide-in 1s ease forwards;
+  animation-delay: 1s;
+}
+@keyframes slide-in{
+  100%{
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.logo {
+  font-size: 25px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.navbar a {
+ 
+  font-size: 18px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  border-bottom: 2px solid transparent;
+  transform: .3s;
+}
+.navbar a:hover,
+.navbar a.active{
+ border-bottom: 2px solid #fff;
+  background-color:transparent;
+} 
+ body {
+    /* font-family: "Poppins", sans-serif;
+    background-color: #0D1B2A; kechasi osmon foni
+    color: #fff; */
+    margin: 0;
+    /* padding: 0; */
+}
+
+.team {
+  margin-top: 50px;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.team h1 {
+    color: #00aaff;
+    margin-bottom: 50px;
+}
+
+.team-members {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.member {
+    background: rgba(0,0 ,0 ,0);
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 170, 255, 0.5);
+}
+
+.img-box {
+ 
+  margin-top: 100px;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 15px auto;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.img-box img {
+  position: relative;
+    
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.img-box:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.member h3 {
+    margin: 10px 0 5px 0;
+    color: #00aaff;
+}
+
+.member p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.member .bio {
+    font-size: 13px;
+    color: #aaa;
+}
+
+/* Responsiv holat */
+@media (max-width: 768px) {
+    .team-members {
+        flex-direction: column;
+        align-items: center;
+    }
+}

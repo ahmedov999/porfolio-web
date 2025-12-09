@@ -1,0 +1,100 @@
+/* =========================
+   TexnoGalaktika — CSS
+   ========================= */
+:root{
+  --bg-dark: #0b0f18;
+  --panel-dark: #0f1724;
+  --neon: #00d4ff;
+  --neon-2: #7b61ff;
+  --accent: #00ff9c;
+  --muted: #9aa7b2;
+  --glass: rgba(255,255,255,0.03);
+  --container: 1100px;
+  --radius: 12px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Reset */
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background: linear-gradient(180deg, var(--bg-dark) 0%, #071022 100%);
+  color: #e6f0ff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+
+/* Container */
+.container{width:90%;max-width:var(--container);margin:0 auto}
+
+/* Navbar */
+.navbar{position:sticky;top:0;z-index:50;background:transparent;padding:18px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;gap:10px;align-items:center;font-family:'Orbitron',sans-serif;font-weight:700;color:var(--neon)}
+.logo-mark{font-size:20px;color:var(--neon-2)}
+.nav-menu a{color:var(--muted);text-decoration:none;margin-left:20px;font-weight:600;transition:color .18s}
+.nav-menu a:hover{color:var(--neon)}
+
+/* HERO */
+.hero{
+  min-height:75vh;
+  display:flex;align-items:center;
+  background-image:
+    radial-gradient(ellipse at 10% 10%, rgba(123,97,255,0.12), transparent 10%),
+    radial-gradient(ellipse at 90% 80%, rgba(0,212,255,0.08), transparent 10%),
+    url('https://source.unsplash.com/1600x900/?galaxy,technology');
+  background-size:cover;
+  background-position:center;
+  padding:70px 0;
+}
+.hero-inner{text-align:left;max-width:760px}
+.hero h1{font-family:'Orbitron',sans-serif;font-size:44px;color:#fff;margin-bottom:12px}
+.hero h1 span{color:var(--accent)}
+.hero p{color:var(--muted);margin-bottom:18px;font-size:18px}
+.hero-ctas{display:flex;gap:12px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid transparent}
+.btn-primary{background:linear-gradient(90deg,var(--neon),var(--neon-2));color:#061016;box-shadow:0 6px 20px rgba(0,212,255,0.08)}
+.btn-ghost{background:transparent;color:var(--neon);border:1px solid rgba(255,255,255,0.06)}
+.btn-accent{background:linear-gradient(90deg,var(--accent),#2ef0b2);color:#00120a;}
+
+/* Sections */
+.section-inner{padding:60px 0;display:flex;align-items:center;gap:30px}
+.section-dark{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+.section-light{background:transparent;padding:50px 0}
+
+/* Grid helpers */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+
+/* Media and cards */
+.media img{width:100%;border-radius:14px;display:block;box-shadow:0 10px 30px rgba(11,15,24,0.6)}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:14px;border-radius:12px;backdrop-filter:blur(4px);text-align:left}
+.card img{width:100%;border-radius:8px;margin-bottom:12px}
+.card h3{color:#fff;margin-bottom:6px}
+.card p{color:var(--muted);font-size:14px}
+
+/* Features list */
+.features{list-style:none;margin-top:12px;padding-left:0;color:var(--muted)}
+.features li{margin:8px 0;padding-left:18px;position:relative}
+.features li:before{content:'▹';position:absolute;left:0;color:var(--neon)}
+
+/* About & skills */
+.about .lead{color:var(--muted);max-width:900px;margin:12px auto 18px;font-size:16px}
+.skills{display:flex;gap:14px;flex-wrap:wrap}
+.skill{background:var(--glass);padding:12px 16px;border-radius:10px;color:var(--muted);min-width:160px}
+
+/* Footer */
+.footer{padding:24px 0;background:transparent;border-top:1px solid rgba(255,255,255,0.03);margin-top:30px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:14px}
+.socials a{color:var(--muted);text-decoration:none;margin-left:12px}
+
+/* Responsive */
+@media (max-width:900px){
+  .grid-2{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .hero h1{font-size:32px}
+  .nav-menu{display:none}
+  .hero-inner{text-align:center}
+  .hero{padding:50px 0}
+  .footer-inner{flex-direction:column;gap:10px}
+}

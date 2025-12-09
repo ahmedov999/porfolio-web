@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BookWorld — Onlayn Kutubxona</title>
+    <link rel="stylesheet" href="./css/pages/book.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="logo">📚 BookWorld</span>
+          <small class="tag">Kitoblar olamiga sho'ng'ing</small>
+        </div>
+        <nav class="nav">
+          <a href="#home">Asosiy</a>
+          <a href="#categories">Janrlar</a>
+          <a href="#bestsellers">Bestseller</a>
+          <a href="#contact">Aloqa</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-inner container">
+        <h1>Kitoblar olamiga <span>sho'ng'ing</span></h1>
+        <p>
+          Yuqori sifatli kitoblar, audio va elektron formatlar — hammasi bir
+          joyda.
+        </p>
+        <div class="hero-ctas">
+          <a href="#bestsellers" class="btn btn-primary">Eng mashhurlari</a>
+          <a href="#categories" class="btn btn-ghost">Janrlarni ko'rish</a>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="categories" class="section">
+        <div class="container">
+          <h2>Janrlar</h2>
+          <div class="chips">
+            <button>Fantastika</button>
+            <button>Roman</button>
+            <button>Darsliklar</button>
+            <button>Biznes</button>
+            <button>Psixologiya</button>
+            <button>Bolalar</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="bestsellers" class="section light">
+        <div class="container">
+          <h2>Eng mashhur kitoblar</h2>
+          <div class="grid books-grid">
+            <!-- Book 1 -->
+            <article class="book-card">
+              <img
+                src="https://munir-admin.xn--h28h.uz/media/2023/04/19/common/baseimage/11-2023-04-19_075738.jpg"
+                alt="Book cover"
+              />
+              <div class="book-info">
+                <h3>Deyl Karnegi</h3>
+                <p class="author">Muallif:Deyl Karnegi</p>
+                <p class="price">Narx: 49 000 UZS</p>
+                <a class="btn btn-sm" href="#">Sotib olish</a>
+              </div>
+            </article>
+
+            <!-- Book 2 -->
+            <article class="book-card">
+              <img src="./assets/icons/1.png" alt="Book cover" />
+              <div class="book-info">
+                <h3>Momaqaldiroq ostida sayr</h3>
+                <p class="author">Muallif: Erkin A'zam</p>
+                <p class="price">Narx: 139 000 UZS</p>
+                <a class="btn btn-sm" href="#">Sotib olish</a>
+              </div>
+            </article>
+
+            <!-- Book 3 -->
+            <article class="book-card">
+              <img src="./assets/icons/image.png" alt="Book cover" />
+              <div class="book-info">
+                <h3>
+                 Xo‘rlanganlar
+                </h3>
+                <p class="author">Muallif: Viktor Gyugo</p>
+                <p class="price">Narx: 159 000 UZS</p>
+                <a class="btn btn-sm" href="#">Sotib olish</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="about-grid">
+            <div>
+              <h2>Biz haqimizda</h2>
+              <p>
+                BookWorld — o‘quvchilarga qulay va tezkor kitob topish imkonini
+                beruvchi onlayn platforma. Biz tanlangan kitoblar, mualliflar va
+                eksklyuziv aksiyalarni taqdim etamiz.
+              </p>
+              <a href="#contact" class="btn btn-primary"
+                >Biz bilan bog'lanish</a
+              >
+            </div>
+            <div class="about-img">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqTgWQd_tboEbAb8i9iqSrD_v7iTaSekddFg&s"
+                alt="Library"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>BookWorld</strong><br />
+          Toshkent, O'zbekiston • info@bookworld.example
+        </div>
+        <div>© 2025 BookWorld</div>
+      </div>
+    </footer>
+  </body>
+</html>

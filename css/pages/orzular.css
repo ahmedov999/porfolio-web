@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff5722;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #ff5722;
+}
+
+/* Hero */
+.hero {
+    background: url('https://i.imgur.com/oYiTqum.jpg') center/cover no-repeat;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 40px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: #ff5722;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #ff5722;
+}
+
+/* Categories */
+.categories {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.cat-btn {
+    padding: 10px 22px;
+    margin: 6px;
+    background: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.cat-btn:hover {
+    background: #e64a19;
+}
+
+/* Menu Cards */
+.menu-container {
+    padding: 30px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 10px 0;
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.price {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff5722;
+    margin-bottom: 10px;
+}
+
+.order-btn {
+    padding: 10px 20px;
+    background: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.order-btn:hover {
+    background: #e64a19;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background: #f3f3f3;
+    padding: 25px;
+    margin-top: 40px;
+}
+.q{
+  width: 200px;
+  height: 260px;
+}
